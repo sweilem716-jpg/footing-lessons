@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أساسات — شرح الفصل الثالث</title>
+<meta name="description" content="دروس الفصل الثالث في تصميم الأساسات: صوت، فيديو، وصفحات تفاعلية لكل درس.">
+<style>
+  :root{
+    --paper:#f7f6f2; --card:#ffffff; --ink:#17201d; --muted:#5f6b66;
+    --line:#e2ded4; --accent:#0f5c4d; --accent-soft:#e7f0ec;
+    --amber:#9a6b12; --amber-soft:#f6efdd;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:"Segoe UI","Noto Naskh Arabic","Noto Sans Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+    line-height:1.75; font-size:17px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1060px; margin:0 auto; padding:0 20px}
+  header{padding:56px 0 8px}
+  .kicker{color:var(--accent); font-size:13px; letter-spacing:.14em; margin:0 0 10px}
+  h1{font-size:clamp(30px,4.6vw,46px); line-height:1.25; margin:0 0 14px; letter-spacing:-.01em}
+  .lede{color:var(--muted); font-size:18px; max-width:60ch; margin:0 0 22px}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 6px; padding:0; list-style:none}
+  .chip{background:var(--card); border:1px solid var(--line); border-radius:999px; padding:4px 13px; font-size:14px; color:var(--muted)}
+  .rule{height:1px; background:var(--line); border:0; margin:34px 0 26px}
+  h2{font-size:15px; letter-spacing:.06em; color:var(--muted); font-weight:600; margin:0 0 16px}
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; padding:0; margin:0; list-style:none}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:20px 20px 16px; display:flex; flex-direction:column; min-height:200px;
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  .card:hover{border-color:#c9c3b4; transform:translateY(-1px)}
+  .card .top{display:flex; align-items:flex-start; gap:12px; margin-bottom:8px}
+  .num{
+    flex:0 0 auto; width:38px; height:38px; border-radius:11px; background:var(--accent-soft);
+    color:var(--accent); display:grid; place-items:center; font-weight:700; font-size:17px;
+  }
+  .card h3{margin:0; font-size:19px; line-height:1.45; font-weight:700}
+  .card p{margin:0 0 16px; color:var(--muted); font-size:15px; flex:1}
+  .tags{display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; padding:0; list-style:none}
+  .tag{font-size:12.5px; color:var(--accent); background:var(--accent-soft); border-radius:6px; padding:2px 8px}
+  .tag.plain{color:var(--muted); background:#f0efe9}
+  .go{
+    display:inline-flex; align-items:center; gap:8px; align-self:flex-start;
+    color:var(--accent); font-weight:600; text-decoration:none; font-size:15px;
+    border-bottom:1px solid transparent;
+  }
+  .go:hover{border-bottom-color:var(--accent)}
+  .go::after{content:"←"; font-size:15px; transition:transform .15s ease}
+  .go:hover::after{transform:translateX(-3px)}
+  .none{font-size:14px; color:var(--muted); align-self:flex-start}
+  .card.soon{background:#fbfaf6; border-style:dashed}
+  .card.soon .num{background:var(--amber-soft); color:var(--amber)}
+  .badge-soon{font-size:12.5px; color:var(--amber); background:var(--amber-soft); border-radius:6px; padding:2px 8px; align-self:flex-start}
+  footer{margin:48px 0 60px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:18px}
+  footer p{margin:0 0 6px}
+  @media (max-width:520px){ header{padding-top:38px} .card{min-height:0} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="kicker">الفصل الثالث · الأساسات</p>
+    <h1>شرح تصميم الأساسات، درسًا بدرس</h1>
+    <p class="lede">كل درس فيه صوت الشرح وفيديو بالرسم، ومعظمها فيه صفحة تفاعلية تفتحها وتبدّل الأرقام وتشوف الحساب بيتحرك. الصفحة دي فهرس لكل الدروس في مكان واحد.</p>
+    <ul class="chips">
+      <li class="chip">١٣ درسًا</li>
+      <li class="chip">١١ صفحة تفاعلية</li>
+      <li class="chip">من المقدمة لحد المسائل</li>
+    </ul>
+  </header>
+
+  <hr class="rule">
+
+  <h2>الدروس</h2>
+  <ul class="grid">
+
+    <li class="card">
+      <div class="top"><span class="num">١</span><h3>المقدمة وأنواع الأساسات والأحمال</h3></div>
+      <p>يعني إيه أساس، وأنواعه، والأحمال اللي بتنزل عليه قبل أي حساب.</p>
+      <ul class="tags"><li class="tag plain">صوت + فيديو</li></ul>
+      <span class="none">مفيش صفحة تفاعلية للدرس ده</span>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٢</span><h3>توزيع الضغط وإجهاد التحمّل المسموح</h3></div>
+      <p>توزيع الضغط تحت الأساس، وإزاي تطلع المساحة من إجهاد التحمّل.</p>
+      <ul class="tags"><li class="tag plain">صوت + فيديو</li><li class="tag plain">حاسبة أوفلاين</li></ul>
+      <span class="none">الحاسبة كانت ملف HTML أوفلاين، اتبعتت مع الدرس</span>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٣</span><h3>إجهادات التشغيل k و j</h3></div>
+      <p>حاسبة القسم المستطيل: k و j و k₁ و k₂ والعمق ومساحة الحديد، مع مقطع مرسوم.</p>
+      <ul class="tags"><li class="tag">حاسبة</li></ul>
+      <a class="go" href="https://files.instinct.com/f88zr0sr8n9s-3">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٤</span><h3>عمق القص الثاقب</h3></div>
+      <p>حاسبة عمق القص الثاقب: العرض b₀ والعمق d والمقاومة، وحكم على العمق كافي ولا لأ.</p>
+      <ul class="tags"><li class="tag">حاسبة</li></ul>
+      <a class="go" href="https://files.instinct.com/lq816n8sxqh8">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٥</span><h3>الخرسانة العادية</h3></div>
+      <p>حاسبة الخرسانة العادية: سماكة القاعدة من إجهاد القص، والعزم، وعرض القاعدة.</p>
+      <ul class="tags"><li class="tag">حاسبة</li></ul>
+      <a class="go" href="https://files.instinct.com/fldzzt1i8mrx">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٦</span><h3>تصميم أساس الحائط</h3></div>
+      <p>مصمم ١٩ خطوة يمشي معاك في تصميم أساس حائط من أول الحمل لآخر تسليح.</p>
+      <ul class="tags"><li class="tag">مصمم</li><li class="tag">١٩ خطوة</li></ul>
+      <a class="go" href="https://files.instinct.com/ea9g1r0zzjsz">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٧</span><h3>مثال ٣.١ — أساس حائط خرسانة عادية</h3></div>
+      <p>المثال محلول بالكامل، والصفحة بتخليك تبدّل الأرقام وتشوف السلسلة بتتحرك.</p>
+      <ul class="tags"><li class="tag">مثال محلول</li></ul>
+      <a class="go" href="https://files.instinct.com/4la9963mhwdr">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٨</span><h3>مثال ٣.٢ — الرباط هو اللي بيحدد العمق</h3></div>
+      <p>العمق بيتظبط بالرباط مش بالقص، والصفحة بتوضح الخطوة اللي بتوقف عندها.</p>
+      <ul class="tags"><li class="tag">مثال محلول</li></ul>
+      <a class="go" href="https://files.instinct.com/1ljyzqs1no5s-example-3-2-bond-set-the">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">٩</span><h3>مثال ٣.٣ — الأساس المربع</h3></div>
+      <p>أساس مربع من الأول: الضغط، القص الثاقب، ثم العزم والحديد في الاتجاهين.</p>
+      <ul class="tags"><li class="tag">مثال محلول</li></ul>
+      <a class="go" href="https://files.instinct.com/muyr0l7d65h4-example-3-3-the-square-footing">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">١٠</span><h3>مثال ٣.٤ — الأساس المستطيل</h3></div>
+      <p>الفرق بين الاتجاهين: العزمين والعمقين، والشريط المركزي، وتصحيح الرباط اللي على حسابي.</p>
+      <ul class="tags"><li class="tag">مثال محلول</li><li class="tag">تصحيح</li></ul>
+      <a class="go" href="https://files.instinct.com/q17nuo67e9nv-example-3-4-the-rectangular-footing">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">١١</span><h3>مثال ٣.٥ — مادتين في أساس واحد</h3></div>
+      <p>قاعدة خرسانة عادية تحت قاعدة مسلحة: التوزيع، والسماكتين، وترتيب التصميم الصح.</p>
+      <ul class="tags"><li class="tag">مثال محلول</li></ul>
+      <a class="go" href="https://files.instinct.com/9t4uiudkdiea-example-3-5-two-materials-one">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">١٢</span><h3>السميلز — الكمرة بين الأساسات</h3></div>
+      <p>قواعد العرض والمنسوب، وليه العرض قاعدة تحميل مش قاعدة مقاومة، وتصميم كمرة حيّ.</p>
+      <ul class="tags"><li class="tag">شرح</li><li class="tag">تصميم حيّ</li></ul>
+      <a class="go" href="https://files.instinct.com/vgwd0x0hslr8-smels-the-beam-between-the-footings">افتح الصفحة</a>
+    </li>
+
+    <li class="card">
+      <div class="top"><span class="num">١٣</span><h3>مسائل ٣.١ و ٣.٢</h3></div>
+      <p>أول درس مسائل: المسألتين محلولتين بالكامل خطوة بخطوة.</p>
+      <ul class="tags"><li class="tag">مسائل</li></ul>
+      <a class="go" href="https://files.instinct.com/0088xojycjnf-problems-3-1-and-3-2">افتح الصفحة</a>
+    </li>
+
+  </ul>
+
+  <footer>
+    <p>الصفحات التفاعلية مستضافة على ملفات Instinct وروابطها خاصة بحساب صاحبها، فاللي معاه الرابط بس هو اللي يفتحها.</p>
+    <p>الفيديوهات والصوت اتبعتوا في المحادثة، والصفحة دي فهرسة ليهم وللصفحات.</p>
+  </footer>
+
+</div>
+</body>
+</html>
