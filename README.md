@@ -13,3 +13,7 @@
 ## النشر على GitHub Pages
 
 Settings → Pages → Source: Deploy from a branch → Branch: `main`، المجلد: `/ (root)`.
+
+## الترخيص
+
+المشروع ده مرخّص بترخيص MIT — نص الترخيص كامل في ملف `LICENSE`.
